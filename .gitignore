@@ -77,6 +77,10 @@ my_android_app/docs/
 /qwen-coder技能对比分析.xlsx
 /study_bg.jpg
 
+# 例外：以下为需要纳入版本库的设计文档（保留历史原名）
+!/前期功能预期.docx
+!/解语猫世界观、故事线与养成线（情绪星云版）.docx
+
 # ---------- 编辑器与系统 ----------
 .vscode/
 *.swp
