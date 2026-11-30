@@ -1,0 +1,84 @@
+# ============================================================
+# 知意喵 App - Git 忽略规则
+# 注意：密钥、数据库、软著材料一律不得进入版本库
+# ============================================================
+
+# ---------- 敏感信息（最高优先级）----------
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.key
+*.pem
+auth_backend/.git/
+
+# ---------- 软著材料（不上传）----------
+softcopyright/
+
+# ---------- Python 后端 ----------
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+auth_backend/backups/
+
+# ---------- Flutter / Dart 前端 ----------
+.dart_tool/
+.flutter-plugins-dependencies
+.flutter-plugins
+.metadata
+*.iml
+.idea/
+**/build/
+my_android_app/.dart_tool/
+my_android_app/.idea/
+my_android_app/.flutter-plugins-dependencies
+my_android_app/.metadata
+
+# ---------- 废弃资源（无引用且超 GitHub 单文件上限）----------
+my_android_app/assets/webgl/
+
+# ---------- 开发过程文档截图 ----------
+my_android_app/docs/
+
+# ---------- 根目录历史实验目录（与前后端无关）----------
+/BDQ_PrivacyAR-main/
+/accompany/
+/app/
+/cat/
+/desk/
+/fu/
+/logs/
+/my_app1/
+/picture/
+/services/
+/u/
+/unity_webgl_export/
+/unitymodels/
+/utils/
+/witage/
+/猫爬架1/
+/猫爬架2/
+
+# ---------- 根目录零散历史文件 ----------
+/*.jpg
+/*.png
+/*.zip
+/*.docx
+/*.xlsx
+/*.iml
+/*.dart
+/root实验.docx
+/1.docx
+/24347114_张涵雨.zip
+/qwen-coder技能对比分析.xlsx
+/study_bg.jpg
+
+# ---------- 编辑器与系统 ----------
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
